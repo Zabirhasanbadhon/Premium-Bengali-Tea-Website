@@ -89,7 +89,13 @@ All customization happens inside `চায়ের আড্ডা.html`.
 
 ## 👨‍💻 Developer
 
-**ZaBir Hasan**
+<p align="center">
+  <b>ZaBir Hasan</b>
+  <br />
+  Python Developer | Machine Learning Enthusiast
+  <br /><br />
+  🌐 <a href="https://www.zabirhasan.com">www.zabirhasan.com</a>
+</p>
 
 <p align="center">
   <strong>চায়ের আড্ডা — এক কাপ চা, হাজার গল্প।</strong>
