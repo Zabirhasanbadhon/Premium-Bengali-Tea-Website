@@ -93,7 +93,6 @@ All customization happens inside `চায়ের আড্ডা.html`.
   <b>ZaBir Hasan</b>
   <br />
   Python Developer | Machine Learning Enthusiast
-  <br /><br />
   🌐 <a href="https://www.zabirhasan.com">www.zabirhasan.com</a>
 </p>
 
